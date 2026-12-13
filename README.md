@@ -1,52 +1,83 @@
+<div align="center">
+
 # Douglas Castro
 
-**Engenheiro de Software no Grupo Casas Bahia**
+**Engenheiro de Software · .NET · React · Arquitetura de Software**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/douglas-castro-b781b4b9)
+Grupo Casas Bahia
 
-Desenvolvedor full stack com foco em **.NET**, **mobile**, **cloud** e **arquitetura de software**. No Grupo Casas Bahia, atuo em projetos de grande escala, com arquitetura limpa e integrações complexas. Tenho interesse especial em performance, código limpo e automação.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge)](https://linkedin.com/in/douglas-castro-b781b4b9)
 
-## Tecnologias
+</div>
 
-| Área | Ferramentas |
-| :--- | :--- |
-| **Linguagens** | C#, JavaScript, TypeScript, Python, Java |
-| **Back-end** | .NET |
-| **Front-end** | React, Angular, Bootstrap, HTML, CSS |
-| **Mobile** | React Native, Android |
-| **Bancos de dados** | PostgreSQL, MySQL, MongoDB, SQLite |
-| **Cloud e DevOps** | Azure, Docker, Git, GitHub, Linux |
+## Sobre
 
-## Em desenvolvimento
+Engenheiro de software full stack, com foco em back-end .NET e arquitetura de software. No Grupo Casas Bahia, atuo em projetos de grande escala e integrações complexas.
 
-Projetos próprios em que estou trabalhando atualmente. Os repositórios são privados.
+Em paralelo, desenvolvo produtos próprios de ponta a ponta, da modelagem de dados à interface, em áreas como saúde, marcenaria, eventos e gestão de condomínios.
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **Esquadro** | SaaS para projetos de marcenaria, com editor 3D de módulos, lista de peças automática e plano de corte. | .NET, React, TypeScript, Three.js, PostgreSQL |
-| **AirsoftControl** | SaaS para gestão de jogos de airsoft: eventos, ingressos, pagamentos e check-in. | .NET, React, TypeScript, PostgreSQL |
-| **Clinora** | Gestão clínica para médicos e dentistas, com agenda, prontuário e financeiro. | .NET, React, TypeScript, PostgreSQL |
-| **CondoGest** | Gestão de condomínios: financeiro, comunicação com moradores e controle de acesso. | .NET, React, PostgreSQL |
-| **Vendê** | Gestão de vendas, com clientes, produtos, orçamentos e contas a pagar e a receber. | .NET, React, TypeScript, PostgreSQL |
-| **Salão na Mão** | SaaS para gestão de salões de beleza, com agendamentos, clientes e colaboradores. | Node.js, React, React Native, PostgreSQL |
+## Produtos em desenvolvimento
+
+**Esquadro** · Projetos de marcenaria<br>
+Editor 3D de módulos no navegador, com lista de peças automática e plano de corte.<br>
+`.NET` `React` `TypeScript` `Three.js` `PostgreSQL`
+
+**AirsoftControl** · Gestão de eventos de airsoft<br>
+Plataforma SaaS com ingressos, inscrições, pagamentos e check-in.<br>
+`.NET` `React` `TypeScript` `PostgreSQL`
+
+**Clinora** · Gestão clínica<br>
+Agenda, prontuário compartilhado e financeiro para médicos e dentistas.<br>
+`.NET` `React` `TypeScript` `PostgreSQL`
+
+**CondoGest** · Gestão de condomínios<br>
+Financeiro, comunicação com moradores e controle de acesso.<br>
+`.NET` `React` `PostgreSQL`
+
+**Vendê** · Gestão de vendas<br>
+Clientes, produtos, orçamentos e contas a pagar e a receber.<br>
+`.NET` `React` `TypeScript` `PostgreSQL`
+
+**Salão na Mão** · Gestão de salões de beleza<br>
+Plataforma SaaS com agendamentos, clientes e colaboradores.<br>
+`Node.js` `React` `React Native` `PostgreSQL`
+
+<sub>Os repositórios destes produtos são privados.</sub>
 
 ## Projetos públicos
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| [**Sorteador**](https://github.com/douglaswcastro/Sorteador) | Site de sorteios com nomes, números, roleta, times e amigo secreto. Roda inteiro no navegador, sem enviar dados a servidores. | JavaScript, HTML, CSS |
-| [**FakeBombCS**](https://github.com/douglaswcastro/FakeBombCS) | Réplica da bomba do Counter-Strike para partidas de airsoft, com teclado, display LCD e [simulação online](https://wokwi.com/projects/394739396689906689). | C++, Arduino |
-| [**BarberCalendar**](https://github.com/douglaswcastro/BarberCalendar) | Aplicativo de agendamento para barbeiros. | React Native |
+- [**Sorteador**](https://github.com/douglaswcastro/Sorteador): sorteios de nomes, números, times e amigo secreto, processados inteiramente no navegador. `JavaScript`
+- [**FakeBombCS**](https://github.com/douglaswcastro/FakeBombCS): dispositivo eletrônico para partidas de airsoft, com teclado e display LCD. Veja a [simulação online](https://wokwi.com/projects/394739396689906689). `C++` `Arduino`
 
-## Atividade no GitHub
+## Tecnologias
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=douglaswcastro&hide_border=true&locale=pt_BR&theme=dark" />
-    <img src="https://streak-stats.demolab.com/?user=douglaswcastro&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Douglas Castro no GitHub" />
-  </picture>
-</p>
+**Back-end**<br>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white)
+
+**Front-end e mobile**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-8A7A00?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)
+
+**Dados**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Cloud e DevOps**<br>
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Contato
 
-Para conversar sobre projetos, oportunidades ou colaborações, me chame no [LinkedIn](https://linkedin.com/in/douglas-castro-b781b4b9).
+Aberto a conversas sobre engenharia de software, arquitetura e parcerias em produtos: [linkedin.com/in/douglas-castro-b781b4b9](https://linkedin.com/in/douglas-castro-b781b4b9)
