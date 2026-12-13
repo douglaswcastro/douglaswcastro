@@ -1,69 +1,39 @@
-<h1 align="center">👋 Olá, eu sou o Douglas Castro</h1>
-<h3 align="center">Engenheiro de Software | Grupo Casas Bahia</h3>
+# Douglas Castro
+
+**Engenheiro de Software no Grupo Casas Bahia**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/douglas-castro-b781b4b9)
+
+Desenvolvedor full stack com foco em **.NET**, **mobile**, **cloud** e **arquitetura de software**. No Grupo Casas Bahia, atuo em projetos de grande escala, com arquitetura limpa e integrações complexas. Tenho interesse especial em performance, código limpo e automação.
+
+## Tecnologias
+
+| Área | Ferramentas |
+| :--- | :--- |
+| **Linguagens** | C#, JavaScript, TypeScript, Python, Java |
+| **Back-end** | .NET |
+| **Front-end** | React, Angular, Bootstrap, HTML, CSS |
+| **Mobile** | React Native, Android |
+| **Bancos de dados** | PostgreSQL, MySQL, MongoDB, SQLite |
+| **Cloud e DevOps** | Azure, Docker, Git, GitHub, Linux |
+
+## Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+| :--- | :--- | :--- |
+| [**Sorteador**](https://github.com/douglaswcastro/Sorteador) | Site de sorteios com nomes, números, roleta, times e amigo secreto. Roda inteiro no navegador, sem enviar dados a servidores. | JavaScript, HTML, CSS |
+| [**FakeBombCS**](https://github.com/douglaswcastro/FakeBombCS) | Réplica da bomba do Counter-Strike para partidas de airsoft, com teclado, display LCD e [simulação online](https://wokwi.com/projects/394739396689906689). | C++, Arduino |
+| [**BarberCalendar**](https://github.com/douglaswcastro/BarberCalendar) | Aplicativo de agendamento para barbeiros. | React Native |
+
+## Atividade no GitHub
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=douglaswcastro&label=Visualizações%20do%20perfil&color=0e75b6&style=flat" alt="Profile views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=douglaswcastro&hide_border=true&locale=pt_BR&theme=dark" />
+    <img src="https://streak-stats.demolab.com/?user=douglaswcastro&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Douglas Castro no GitHub" />
+  </picture>
 </p>
 
----
+## Contato
 
-## 🚀 Sobre mim
-Sou Engenheiro de Software com experiência em desenvolvimento **Full Stack**, automações, aplicativos mobile e soluções de alto desempenho.  
-Trabalho atualmente no **Grupo Casas Bahia**, atuando em projetos de grande escala, arquitetura limpa e integrações complexas.
-
-- 🔭 Focado em: **.NET**, **Mobile**, **Cloud**, **Arquitetura de Software**  
-- 💡 Apaixonado por: performance, clean code, boas práticas e automações  
-- 🎯 Buscando sempre novos desafios e evolução contínua  
-
----
-
-## 🔗 Conecte-se comigo
-<p>
-  <a href="https://linkedin.com/in/douglas-castro-b781b4b9" target="_blank">
-    <img height="35" src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
-
----
-
-## 🛠️ Tecnologias & Ferramentas
-
-### **Linguagens & Frameworks**
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,python,java" />
-</p>
-
-### **Front-end**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,angular" />
-</p>
-
-### **Mobile**
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,react" />
-</p>
-
-### **Banco de Dados**
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" />
-</p>
-
-### **DevOps | Cloud**
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,docker,git,github,linux" />
-</p>
-
----
-
-<p align="center">
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=douglaswcastro&theme=dark&hide_border=true" />
-</p>
-
----
-
-## 🧠 Sempre aprendendo
-> “A tecnologia muda rápido, quem trabalha com ela precisa mudar ainda mais rápido.”
-
-Se quiser ver algum projeto, melhoria ou colaboração, fique à vontade para me chamar! 🚀
-
----
+Para conversar sobre projetos, oportunidades ou colaborações, me chame no [LinkedIn](https://linkedin.com/in/douglas-castro-b781b4b9).
