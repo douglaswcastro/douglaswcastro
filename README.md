@@ -17,7 +17,20 @@ Desenvolvedor full stack com foco em **.NET**, **mobile**, **cloud** e **arquite
 | **Bancos de dados** | PostgreSQL, MySQL, MongoDB, SQLite |
 | **Cloud e DevOps** | Azure, Docker, Git, GitHub, Linux |
 
-## Projetos em destaque
+## Em desenvolvimento
+
+Projetos próprios em que estou trabalhando atualmente. Os repositórios são privados.
+
+| Projeto | Descrição | Tecnologias |
+| :--- | :--- | :--- |
+| **Esquadro** | SaaS para projetos de marcenaria, com editor 3D de módulos, lista de peças automática e plano de corte. | .NET, React, TypeScript, Three.js, PostgreSQL |
+| **AirsoftControl** | SaaS para gestão de jogos de airsoft: eventos, ingressos, pagamentos e check-in. | .NET, React, TypeScript, PostgreSQL |
+| **Clinora** | Gestão clínica para médicos e dentistas, com agenda, prontuário e financeiro. | .NET, React, TypeScript, PostgreSQL |
+| **CondoGest** | Gestão de condomínios: financeiro, comunicação com moradores e controle de acesso. | .NET, React, PostgreSQL |
+| **Vendê** | Gestão de vendas, com clientes, produtos, orçamentos e contas a pagar e a receber. | .NET, React, TypeScript, PostgreSQL |
+| **Salão na Mão** | SaaS para gestão de salões de beleza, com agendamentos, clientes e colaboradores. | Node.js, React, React Native, PostgreSQL |
+
+## Projetos públicos
 
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
