@@ -14,7 +14,29 @@ Grupo Casas Bahia
 
 Engenheiro de software full stack, com foco em back-end .NET e arquitetura de software. No Grupo Casas Bahia, atuo em projetos de grande escala e integrações complexas.
 
-Em paralelo, desenvolvo produtos próprios de ponta a ponta, da modelagem de dados à interface, em áreas como saúde, marcenaria, eventos e gestão de condomínios.
+Em paralelo, desenvolvo produtos próprios de ponta a ponta, da modelagem de dados à interface, em áreas como saúde, marcenaria, eventos e gestão de condomínios. Também mantenho o **Linix**, um aplicativo de código aberto para Ubuntu.
+
+## Projeto em destaque: Linix
+
+<a href="https://github.com/douglaswcastro/Linix"><img src="https://raw.githubusercontent.com/douglaswcastro/Linix/main/dados/captura.png" width="820" alt="Tela inicial do Linix, com as categorias na lateral, os cartões de manutenção e os perfis prontos"></a>
+
+**Seu Ubuntu pronto em poucos cliques.** Programas, drivers, jogos, temas e ajustes do sistema em um aplicativo só.
+
+- Instala vários programas de uma vez e mostra cada comando em um terminal integrado
+- Traz perfis prontos: Essencial, Jogos, Desenvolvimento e Criação
+- Exporta o que está instalado para repetir a configuração em outro computador
+- Funciona pela interface gráfica ou pela linha de comando
+
+`Python` `GTK` `Shell Script` · Licença MIT
+
+[![Última versão do Linix](https://img.shields.io/github/v/release/douglaswcastro/Linix?label=vers%C3%A3o&color=8b45e6&style=flat-square)](https://github.com/douglaswcastro/Linix/releases/latest)
+
+**[Ver o repositório](https://github.com/douglaswcastro/Linix)** · **[Baixar a última versão](https://github.com/douglaswcastro/Linix/releases/latest)**
+
+## Outros projetos públicos
+
+- [**Sorteador**](https://github.com/douglaswcastro/Sorteador): sorteios de nomes, números, times e amigo secreto, processados inteiramente no navegador. `JavaScript`
+- [**FakeBombCS**](https://github.com/douglaswcastro/FakeBombCS): dispositivo eletrônico para partidas de airsoft, com teclado e display LCD. Veja a [simulação online](https://wokwi.com/projects/394739396689906689). `C++` `Arduino`
 
 ## Produtos em desenvolvimento
 
@@ -44,11 +66,6 @@ Plataforma SaaS com agendamentos, clientes e colaboradores.<br>
 
 <sub>Os repositórios destes produtos são privados.</sub>
 
-## Projetos públicos
-
-- [**Sorteador**](https://github.com/douglaswcastro/Sorteador): sorteios de nomes, números, times e amigo secreto, processados inteiramente no navegador. `JavaScript`
-- [**FakeBombCS**](https://github.com/douglaswcastro/FakeBombCS): dispositivo eletrônico para partidas de airsoft, com teclado e display LCD. Veja a [simulação online](https://wokwi.com/projects/394739396689906689). `C++` `Arduino`
-
 ## Tecnologias
 
 **Back-end**<br>
@@ -72,10 +89,12 @@ Plataforma SaaS com agendamentos, clientes e colaboradores.<br>
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Cloud e DevOps**<br>
+**Cloud, DevOps e sistemas**<br>
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Shell Script](https://img.shields.io/badge/Shell_Script-3A7D1E?style=flat-square&logo=gnubash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Contato
